@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service - Popcorn Pin</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <img src="images/app_logo.png" alt="Popcorn Pin Logo">
+      <span>Popcorn Pin</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#features">Feature</a></li>
+      <li><a href="index.html#interactive">Preview</a></li>
+      <li><a href="versions.html">Versions</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html" class="active">Terms of Service</a></li>
+    </ul>
+    <button class="btn-primary" onclick="showComingSoonModal()">Get App v2.0.0</button>
+  </header>
+
+  <!-- Terms Content Container -->
+  <main class="page-container">
+    <h1 class="page-title">Terms of Service</h1>
+    <span class="page-date">Last Updated: December 2026 | Popcorn Pin Version 2.0.0</span>
+
+    <div class="policy-block">
+      <p>
+        Welcome to <strong>Popcorn Pin</strong>. By downloading, accessing, or using the Popcorn Pin application or website, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services.
+      </p>
+    </div>
+
+    <!-- Section 1 -->
+    <div class="policy-block">
+      <h2>1. Description of Service</h2>
+      <p>
+        Popcorn Pin is a personal entertainment tracking and social sharing application. The app enables users to capture search queries, organize movies and TV shows into watchlists, discover OTT streaming availability, and share public watchlists with approved friends.
+      </p>
+    </div>
+
+    <!-- Section 2 -->
+    <div class="policy-block">
+      <h2>2. User Accounts & Security</h2>
+      <ul>
+        <li>You must sign in using a valid Google Account to access cloud synchronization and social features.</li>
+        <li>You are responsible for maintaining the confidentiality of your account credentials.</li>
+        <li>You agree to choose an appropriate, respectful <code>@username</code> handle that does not infringe on registered trademarks or impersonate others.</li>
+      </ul>
+    </div>
+
+    <!-- Section 3 -->
+    <div class="policy-block">
+      <h2>3. Acceptable Use & Social Conduct</h2>
+      <p>When using Popcorn Pin's Social Hub and Watchlist Sharing features, you agree not to:</p>
+      <ul>
+        <li>Harass, abuse, or send unsolicited follow requests to other users.</li>
+        <li>Use automated bots or scrapers to extract user data or API metadata.</li>
+        <li>Attempt to bypass privacy settings or access another user's private watchlist entries (`isPrivate = true`).</li>
+      </ul>
+    </div>
+
+    <!-- Section 4 -->
+    <div class="policy-block">
+      <h2>4. Intellectual Property & Third-Party Content</h2>
+      <p>
+        All movie posters, titles, synopses, and ratings displayed in Popcorn Pin are provided for informational and personal discovery purposes via third-party APIs (OMDb API and Watchmode API). Poster images and trademarks belong to their respective copyright holders and studio distributors. Popcorn Pin does not host or stream video content directly.
+      </p>
+    </div>
+
+    <!-- Section 5 -->
+    <div class="policy-block">
+      <h2>5. Limitation of Liability</h2>
+      <p>
+        Popcorn Pin is provided on an "AS IS" and "AS AVAILABLE" basis. We do not guarantee uninterrupted service, 100% accuracy of third-party streaming availability data, or perpetual cloud storage availability. In no event shall Popcorn Pin or its developers be liable for indirect damages arising from app usage.
+      </p>
+    </div>
+
+    <!-- Section 6 -->
+    <div class="policy-block">
+      <h2>6. Changes to Terms</h2>
+      <p>
+        We reserve the right to update or modify these Terms of Service at any time. Continued use of the application following updates constitutes acceptance of the modified terms.
+      </p>
+    </div>
+
+    <!-- Section 7 -->
+    <div class="policy-block">
+      <h2>7. Contact Information</h2>
+      <p>For inquiries regarding these Terms of Service, contact us at:</p>
+      <p><strong>Email:</strong> <a href="mailto:popcornpin.support@gmail.com">popcornpin.support@gmail.com</a></p>
+    </div>
+  </main>
+
+  <!-- Coming Soon Toast Modal -->
+  <div id="comingSoonModal" class="toast-overlay" onclick="closeComingSoonModal(event)">
+    <div class="toast-card" onclick="event.stopPropagation()">
+      <div class="toast-icon">🍿</div>
+      <h3 class="toast-title">Popcorn Pin v2.0.0</h3>
+      <p class="toast-body">
+        The official APK release is coming soon! The build is currently undergoing final verification and will be published shortly.
+      </p>
+      <button class="toast-btn" onclick="closeComingSoonModal()">Got It</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#features">Feature</a>
+      <a href="index.html#interactive">Preview</a>
+      <a href="versions.html">Versions</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </div>
+    <p class="footer-copy">© 2026 Popcorn Pin. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function showComingSoonModal() {
+      document.getElementById('comingSoonModal').classList.add('active');
+    }
+
+    function closeComingSoonModal(event) {
+      document.getElementById('comingSoonModal').classList.remove('active');
+    }
+  </script>
+
+</body>
+</html>

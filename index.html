@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Popcorn Pin - Pin, Stream & Share Your Movies & TV Shows</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <img src="images/app_logo.png" alt="Popcorn Pin Logo">
+      <span>Popcorn Pin</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" id="nav-home" class="active">Home</a></li>
+      <li><a href="index.html#features" id="nav-feature">Feature</a></li>
+      <li><a href="index.html#interactive" id="nav-preview">Preview</a></li>
+      <li><a href="versions.html">Versions</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Service</a></li>
+    </ul>
+    <button class="btn-primary" onclick="showComingSoonModal()">Get App v2.0.0</button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">🍿 What's New in v2.0.0 — Social Watchlist Sharing</div>
+      <h1 class="hero-title">Pin, Stream & Share Your Favorite Titles</h1>
+      <p class="hero-subtitle">
+        Popcorn Pin captures movies and TV shows from anywhere on your phone, enriches them with IMDb metadata, discovers live OTT streaming sources across 54 countries, and shares public watchlists with your friends!
+      </p>
+      <div class="hero-ctas">
+        <button class="btn-primary" onclick="showComingSoonModal()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-9l6 4.5-6 4.5z"/></svg>
+          Download APK v2.0.0
+        </button>
+        <a href="#features" class="btn-secondary">Explore Features</a>
+      </div>
+    </div>
+
+    <div class="hero-preview">
+      <div class="phone-mockup">
+        <div class="phone-screen">
+          <!-- Mockup Header -->
+          <div style="display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 12px;">
+            <div style="display: flex; align-items: center; gap: 8px;">
+              <img src="images/app_logo.png" alt="Popcorn Pin" style="width: 24px; height: 24px; border-radius: 50%;">
+              <span style="font-weight: 700; font-size: 0.9rem; color: #FFF;">Popcorn Pin</span>
+            </div>
+            <span style="background: rgba(99,91,255,0.2); color: #635BFF; padding: 2px 8px; border-radius: 6px; font-size: 0.75rem; font-weight: 700;">👥 Social</span>
+          </div>
+
+          <!-- Mockup Movie Card 1 -->
+          <div style="background: #1F1D2B; border-radius: 12px; padding: 10px; border: 1px solid rgba(255,255,255,0.08); display: flex; gap: 10px; align-items: center; overflow: hidden;">
+            <img src="https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_SX300.jpg" alt="Inception Poster" style="width: 46px; height: 66px; border-radius: 8px; object-fit: cover; background: #333; flex-shrink: 0;">
+            <div style="flex: 1; min-width: 0;">
+              <div style="display: flex; justify-content: flex-start; align-items: center; gap: 6px; margin-bottom: 4px;">
+                <span style="font-weight: 700; font-size: 0.85rem; color: #FFF; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Inception</span>
+                <span style="background: rgba(99,91,255,0.15); color: #635BFF; font-size: 0.62rem; padding: 2px 5px; border-radius: 4px; font-weight: 700; flex-shrink: 0;">Movie</span>
+              </div>
+              <div style="display: flex; gap: 4px; align-items: center; font-size: 0.68rem; color: #A09EAD; margin-bottom: 4px; flex-wrap: wrap;">
+                <span>2010</span>
+                <span>•</span>
+                <span style="color: #FFB800; font-weight: 700;">★ 8.8</span>
+                <span style="background: rgba(46,125,50,0.2); color: #2E7D32; padding: 1px 4px; border-radius: 3px; font-weight: 700;">Watched</span>
+              </div>
+              <div style="font-size: 0.65rem; color: #635BFF; font-weight: 700;">★ Sarah rated this 5/5</div>
+            </div>
+          </div>
+
+          <!-- Mockup Card 2 (Mr. Robot) -->
+          <div style="background: #1F1D2B; border-radius: 12px; padding: 10px; border: 1px solid rgba(255,255,255,0.08); display: flex; gap: 10px; align-items: center; overflow: hidden;">
+            <img src="https://m.media-amazon.com/images/M/MV5BOTg4NTBiZDAtZTc0YS00NzZlLTg4Y2ItNGQ3M2ZlMDM5MWQzXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg" alt="Mr. Robot Poster" style="width: 46px; height: 66px; border-radius: 8px; object-fit: cover; background: #333; flex-shrink: 0;">
+            <div style="flex: 1; min-width: 0;">
+              <div style="display: flex; justify-content: flex-start; align-items: center; gap: 6px; margin-bottom: 4px;">
+                <span style="font-weight: 700; font-size: 0.85rem; color: #FFF; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Mr. Robot</span>
+                <span style="background: rgba(99,91,255,0.15); color: #635BFF; font-size: 0.62rem; padding: 2px 5px; border-radius: 4px; font-weight: 700; flex-shrink: 0;">TV Show</span>
+              </div>
+              <div style="display: flex; gap: 4px; align-items: center; font-size: 0.68rem; color: #A09EAD; flex-wrap: wrap;">
+                <span>2015–2019</span>
+                <span>•</span>
+                <span style="color: #FFB800; font-weight: 700;">★ 8.5</span>
+                <span style="background: rgba(255,184,0,0.2); color: #FFB800; padding: 1px 4px; border-radius: 3px; font-weight: 700;">Watching</span>
+              </div>
+            </div>
+            <div style="width: 22px; height: 22px; border-radius: 50%; background: #2E7D32; display: flex; align-items: center; justify-content: center; color: white; font-size: 0.7rem; font-weight: bold; flex-shrink: 0;">✓</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="features-section">
+    <div class="section-header">
+      <span class="section-tag">Powerful Features</span>
+      <h2 class="section-title">Everything You Need for Your Watchlist</h2>
+      <p class="section-subtitle">
+        From floating query capture to social watchlist sharing, Popcorn Pin is designed to elevate your movie and TV show tracking experience.
+      </p>
+    </div>
+
+    <div class="features-grid">
+      <!-- Feature 1 -->
+      <div class="feature-card">
+        <div class="feature-icon">🔍</div>
+        <h3>Smart Query Capture</h3>
+        <p>Capture Google searches, share sheet links, or floating overlay pins. Popcorn Pin automatically strips URLs and enriches clean titles with IMDb ratings, posters, and plot synopses via live OMDb API lookups.</p>
+      </div>
+
+      <!-- Feature 2 -->
+      <div class="feature-card">
+        <div class="feature-icon">📺</div>
+        <h3>Where to Watch (54 Countries)</h3>
+        <p>Discover live OTT streaming availability (Netflix, Prime Video, Disney+, Hotstar, Apple TV+) with brand-colored logo badges. Supports 54 Watchmode countries.</p>
+      </div>
+
+      <!-- Feature 3 -->
+      <div class="feature-card">
+        <div class="feature-icon">🌐</div>
+        <h3>Public & Private Privacy</h3>
+        <p>Keep your watchlist personalized. Mark any title as 🌐 Public to share with friends, or 🔒 Private to keep it strictly hidden from followers.</p>
+      </div>
+
+      <!-- Feature 4 -->
+      <div class="feature-card">
+        <div class="feature-icon">👥</div>
+        <h3>Social Hub & Friends</h3>
+        <p>Find friends by @username, send follow requests, manage requests, and browse your accepted friends' public watchlists.</p>
+      </div>
+
+      <!-- Feature 5 -->
+      <div class="feature-card">
+        <div class="feature-icon">📥</div>
+        <h3>1-Tap Watchlist Import</h3>
+        <p>Browse a friend's public watchlist, select single or multiple titles, and import them directly into your Unwatched list with 1 tap and duplicate protection badges.</p>
+      </div>
+
+      <!-- Feature 6 -->
+      <div class="feature-card">
+        <div class="feature-icon">🔔</div>
+        <h3>Background Notifications</h3>
+        <p>Stay connected 24/7. Receive real-time push alerts when friends add new titles or start watching/rating movies with direct deep-linked [ View Watchlist ] action buttons.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Section -->
+  <section id="interactive" class="interactive-section">
+    <div class="section-header">
+      <span class="section-tag">Interactive Preview</span>
+      <h2 class="section-title">Experience Popcorn Pin 2.0 In Action</h2>
+    </div>
+
+    <div class="tab-buttons">
+      <button class="tab-btn active" onclick="switchTab('watchlist')">Watchlist View</button>
+      <button class="tab-btn" onclick="switchTab('social')">Social Hub</button>
+      <button class="tab-btn" onclick="switchTab('details')">Streaming Details</button>
+    </div>
+
+    <!-- Tab 1: Watchlist -->
+    <div id="tab-watchlist" class="tab-content active">
+      <div>
+        <h3 style="font-size: 1.4rem; margin-bottom: 12px; color: #FFF;">3-Stage Watch Status Tracking</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 18px; font-size: 0.95rem;">
+          Organize your entertainment seamlessly into <strong>Unwatched</strong>, <strong>Watching</strong>, and <strong>Watched</strong> categories. Filter by Movie, TV Show, or Other, with color-coded action buttons to update your progress in 1 tap.
+        </p>
+        <ul style="color: var(--text-secondary); padding-left: 18px; font-size: 0.9rem;">
+          <li style="margin-bottom: 6px;"><strong>Unwatched:</strong> Soft Indigo cards with Play (▶) action button.</li>
+          <li style="margin-bottom: 6px;"><strong>Watching:</strong> Warm Amber cards with Checkmark (✔) action button.</li>
+          <li style="margin-bottom: 6px;"><strong>Watched:</strong> Crisp Green cards with Star rating picker and Rewatch (↺) button.</li>
+        </ul>
+      </div>
+      <div style="background: var(--bg-dark); border-radius: var(--radius-md); padding: 16px; border: 1px solid var(--border-subtle); width: 100%;">
+        <div style="display: flex; gap: 6px; margin-bottom: 14px; flex-wrap: wrap;">
+          <span style="background: var(--indigo-primary); color: white; padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 0.78rem;">Unwatched (67)</span>
+          <span style="background: rgba(255,184,0,0.15); color: #FFB800; padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 0.78rem;">Watching (13)</span>
+          <span style="background: rgba(46,125,50,0.15); color: #2E7D32; padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 0.78rem;">Watched (34)</span>
+        </div>
+        <div style="background: var(--card-bg); padding: 12px; border-radius: 12px; font-size: 0.85rem;">
+          <div style="font-weight: 700; margin-bottom: 4px; color: #FFF;">The Altruists <span style="background: rgba(99,91,255,0.15); color: #635BFF; font-size: 0.68rem; padding: 2px 6px; border-radius: 4px;">TV Show</span></div>
+          <div style="color: var(--text-secondary); font-size: 0.78rem;">2026 • Biography • Netflix</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab 2: Social -->
+    <div id="tab-social" class="tab-content">
+      <div>
+        <h3 style="font-size: 1.4rem; margin-bottom: 12px; color: #FFF;">Friend Watchlists & 1-Tap Import</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 18px; font-size: 0.95rem;">
+          Connect with friends by searching unique <code>@usernames</code>. Tap on any accepted friend to browse their public watchlist, filter titles in real time, and import selected movies straight to your unwatched list.
+        </p>
+      </div>
+      <div style="background: var(--bg-dark); border-radius: var(--radius-md); padding: 16px; border: 1px solid var(--border-subtle); width: 100%;">
+        <div style="color: var(--text-primary); font-weight: 700; margin-bottom: 12px;">Sarah's Public Watchlist (4)</div>
+        <div style="background: var(--card-bg); padding: 12px; border-radius: 12px; margin-bottom: 10px; border: 1.5px solid #2E7D32;">
+          <div style="display: flex; justify-content: space-between;">
+            <div style="font-weight: 700; color: #FFF; font-size: 0.88rem;">Clayface <span style="color: #635BFF; font-size: 0.72rem;">[ Movie ]</span></div>
+            <div style="color: #2E7D32; font-size: 0.78rem; font-weight: 700;">✓ In Watchlist</div>
+          </div>
+          <div style="font-size: 0.75rem; color: var(--text-secondary); margin-top: 4px;">🛡 2026 • Unwatched</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab 3: Details -->
+    <div id="tab-details" class="tab-content">
+      <div>
+        <h3 style="font-size: 1.4rem; margin-bottom: 12px; color: #FFF;">Where to Watch & Personal Notes</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 18px; font-size: 0.95rem;">
+          Open any title to view high-resolution posters, plot synopses, user star ratings, personal notes, and region-scoped streaming options. Tap the Privacy badge to switch between 🌐 Public and 🔒 Private with 1 tap.
+        </p>
+      </div>
+      <div style="background: var(--bg-dark); border-radius: var(--radius-md); padding: 16px; border: 1px solid var(--border-subtle); width: 100%;">
+        <div style="display: flex; gap: 8px; margin-bottom: 12px;">
+          <span style="background: rgba(99,91,255,0.15); color: #635BFF; padding: 4px 10px; border-radius: 6px; font-weight: 700; font-size: 0.78rem;">Movie</span>
+          <span style="background: rgba(46,125,50,0.15); color: #2E7D32; padding: 4px 10px; border-radius: 6px; font-weight: 700; font-size: 0.78rem;">🌐 Public ✏️</span>
+        </div>
+        <div style="font-size: 0.82rem; color: var(--text-secondary);">Where to Watch 🇮🇳 IN</div>
+        <div style="display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap;">
+          <span style="background: #333; color: white; padding: 5px 10px; border-radius: 6px; font-size: 0.78rem; font-weight: 700;">Netflix</span>
+          <span style="background: #333; color: white; padding: 5px 10px; border-radius: 6px; font-size: 0.78rem; font-weight: 700;">Prime Video</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download Footer CTA -->
+  <section id="download" style="padding: 100px 5%; text-align: center; max-width: 800px; margin: 0 auto;">
+    <h2 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 16px;">Ready to Elevate Your Watchlist?</h2>
+    <p style="color: var(--text-secondary); font-size: 1.1rem; margin-bottom: 36px;">
+      Download Popcorn Pin v2.0.0 today and start pinning, streaming, and sharing movies and TV shows with your friends.
+    </p>
+    <button class="btn-primary" style="font-size: 1.1rem; padding: 14px 32px;" onclick="showComingSoonModal()">
+      Download APK Release v2.0.0
+    </button>
+  </section>
+
+  <!-- Coming Soon Toast Modal -->
+  <div id="comingSoonModal" class="toast-overlay" onclick="closeComingSoonModal(event)">
+    <div class="toast-card" onclick="event.stopPropagation()">
+      <div class="toast-icon">🍿</div>
+      <h3 class="toast-title">Popcorn Pin v2.0.0</h3>
+      <p class="toast-body">
+        The official APK release is coming soon! The build is currently undergoing final verification and will be published shortly.
+      </p>
+      <button class="toast-btn" onclick="closeComingSoonModal()">Got It</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#features">Feature</a>
+      <a href="index.html#interactive">Preview</a>
+      <a href="versions.html">Versions</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </div>
+    <p class="footer-copy">© 2026 Popcorn Pin. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function showComingSoonModal() {
+      document.getElementById('comingSoonModal').classList.add('active');
+    }
+
+    function closeComingSoonModal(event) {
+      document.getElementById('comingSoonModal').classList.remove('active');
+    }
+
+    function switchTab(tabName) {
+      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+      document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+
+      event.target.classList.add('active');
+      document.getElementById('tab-' + tabName).classList.add('active');
+    }
+
+    // Scroll & Nav Link Highlighting
+    const navHome = document.getElementById('nav-home');
+    const navFeature = document.getElementById('nav-feature');
+    const navPreview = document.getElementById('nav-preview');
+
+    const featuresSec = document.getElementById('features');
+    const interactiveSec = document.getElementById('interactive');
+
+    function updateNavHighlights() {
+      const featRect = featuresSec.getBoundingClientRect();
+      const interRect = interactiveSec.getBoundingClientRect();
+
+      navHome.classList.remove('active');
+      navFeature.classList.remove('active');
+      navPreview.classList.remove('active');
+
+      if (interRect.top <= 250 && interRect.bottom >= 200) {
+        navPreview.classList.add('active');
+      } else if (featRect.top <= 250 && featRect.bottom >= 200) {
+        navFeature.classList.add('active');
+      } else {
+        navHome.classList.add('active');
+      }
+    }
+
+    window.addEventListener('scroll', updateNavHighlights);
+    window.addEventListener('load', updateNavHighlights);
+  </script>
+</body>
+</html>

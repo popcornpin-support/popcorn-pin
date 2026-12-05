@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Popcorn Pin</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <img src="images/app_logo.png" alt="Popcorn Pin Logo">
+      <span>Popcorn Pin</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#features">Feature</a></li>
+      <li><a href="index.html#interactive">Preview</a></li>
+      <li><a href="versions.html">Versions</a></li>
+      <li><a href="privacy.html" class="active">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Service</a></li>
+    </ul>
+    <button class="btn-primary" onclick="showComingSoonModal()">Get App v2.0.0</button>
+  </header>
+
+  <!-- Privacy Policy Content Container -->
+  <main class="page-container">
+    <h1 class="page-title">Privacy Policy</h1>
+    <span class="page-date">Last Updated: December 2026 | Popcorn Pin Version 2.0.0</span>
+
+    <div class="policy-block">
+      <p>
+        At <strong>Popcorn Pin</strong>, accessible from our mobile application and website, we prioritize the privacy of our users. This Privacy Policy document outlines the types of information collected, stored, and processed by Popcorn Pin and how we handle your data in accordance with Google Play Developer Policies and global data privacy standards.
+      </p>
+    </div>
+
+    <!-- Section 1 -->
+    <div class="policy-block">
+      <h2>1. Information We Collect</h2>
+      <p>Popcorn Pin collects information necessary to provide entertainment metadata lookups, cloud watchlist synchronization, and social sharing features:</p>
+      <ul>
+        <li><strong>Google Account Authentication Data:</strong> When you sign in with Google, we collect your display name, email address, profile picture URL, and unique Google Firebase UID (`userId`).</li>
+        <li><strong>User-Generated Watchlist Data:</strong> Titles, release years, IMDb IDs, categories, user star ratings, personal notes, watch status (`Unwatched`, `Watching`, `Watched`), and privacy state (`isPrivate`).</li>
+        <li><strong>Social Handle & Connections:</strong> Unique username (`@handle`), follow requests, accepted friend connections, and friend notification preferences.</li>
+        <li><strong>Device & Regional Information:</strong> Device SIM country code / region preference (for OTT streaming availability lookups) and Firebase Cloud Messaging (FCM) push tokens for social activity notifications.</li>
+      </ul>
+    </div>
+
+    <!-- Section 2 -->
+    <div class="policy-block">
+      <h2>2. Public vs. Private Data Controls (Your Privacy Rights)</h2>
+      <p>Popcorn Pin provides granular privacy controls over your watchlist entries:</p>
+      <ul>
+        <li><strong>🌐 Public Watchlist Items (`isPrivate = false`):</strong> By default, public titles are visible to your accepted friends in your Public Watchlist and trigger push notifications to your followers when added or moved to `Watching` or `Watched`.</li>
+        <li><strong>🔒 Private Watchlist Items (`isPrivate = true`):</strong> Any title marked as Private is strictly confidential. Private items are stored encrypted in your account, are hidden from all friends, and never trigger push notifications or social activity alerts.</li>
+      </ul>
+    </div>
+
+    <!-- Section 3 -->
+    <div class="policy-block">
+      <h2>3. How We Use Your Information</h2>
+      <p>We use collected data solely for operating and enhancing the Popcorn Pin application:</p>
+      <ul>
+        <li>To sync your personal watchlist across devices using Google Cloud Firestore and local Room database caching.</li>
+        <li>To look up live movie posters, ratings, and synopses via the OMDb API and Watchmode OTT streaming API.</li>
+        <li>To deliver real-time background notifications (such as follow requests and friend watchlist activity) via Firebase Cloud Messaging.</li>
+      </ul>
+    </div>
+
+    <!-- Section 4 -->
+    <div class="policy-block">
+      <h2>4. Data Sharing & Third-Party Services</h2>
+      <p>We do not sell, trade, or rent your personal data to third parties. Popcorn Pin integrates with trusted third-party service providers:</p>
+      <ul>
+        <li><strong>Google Firebase Auth & Cloud Firestore:</strong> Account authentication, cloud backup, and database persistence.</li>
+        <li><strong>Firebase Cloud Messaging (FCM):</strong> Push notification delivery.</li>
+        <li><strong>OMDb API & Watchmode API:</strong> Public entertainment metadata and OTT streaming availability lookups.</li>
+      </ul>
+    </div>
+
+    <!-- Section 5 -->
+    <div class="policy-block">
+      <h2>5. Account Deletion & Data Retention</h2>
+      <p>
+        You have complete ownership of your data. You may delete individual watchlist entries, toggle titles to Private, or request full account and cloud watchlist deletion at any time by contacting our support team or navigating to Settings in the Popcorn Pin app.
+      </p>
+    </div>
+
+    <!-- Section 6 -->
+    <div class="policy-block">
+      <h2>6. Contact Us</h2>
+      <p>
+        If you have questions or concerns regarding this Privacy Policy or Popcorn Pin data practices, please contact us at:
+      </p>
+      <p><strong>Email:</strong> <a href="mailto:popcornpin.support@gmail.com">popcornpin.support@gmail.com</a></p>
+    </div>
+  </main>
+
+  <!-- Coming Soon Toast Modal -->
+  <div id="comingSoonModal" class="toast-overlay" onclick="closeComingSoonModal(event)">
+    <div class="toast-card" onclick="event.stopPropagation()">
+      <div class="toast-icon">🍿</div>
+      <h3 class="toast-title">Popcorn Pin v2.0.0</h3>
+      <p class="toast-body">
+        The official APK release is coming soon! The build is currently undergoing final verification and will be published shortly.
+      </p>
+      <button class="toast-btn" onclick="closeComingSoonModal()">Got It</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#features">Feature</a>
+      <a href="index.html#interactive">Preview</a>
+      <a href="versions.html">Versions</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </div>
+    <p class="footer-copy">© 2026 Popcorn Pin. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function showComingSoonModal() {
+      document.getElementById('comingSoonModal').classList.add('active');
+    }
+
+    function closeComingSoonModal(event) {
+      document.getElementById('comingSoonModal').classList.remove('active');
+    }
+  </script>
+
+</body>
+</html>

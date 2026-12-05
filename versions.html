@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Version History - Popcorn Pin</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <img src="images/app_logo.png" alt="Popcorn Pin Logo">
+      <span>Popcorn Pin</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#features">Feature</a></li>
+      <li><a href="index.html#interactive">Preview</a></li>
+      <li><a href="versions.html" class="active">Versions</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Service</a></li>
+    </ul>
+    <button class="btn-primary" onclick="showComingSoonModal()">Get App v2.0.0</button>
+  </header>
+
+  <!-- Version History Container -->
+  <main class="page-container">
+    <h1 class="page-title">Version History</h1>
+    <span class="page-date">Release & Changelog Archive</span>
+
+    <!-- Version 2.0.0 -->
+    <div class="policy-block" style="background: var(--card-bg); padding: 32px; border-radius: var(--radius-lg); border: 1px solid rgba(99, 91, 255, 0.4); margin-bottom: 32px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px;">
+        <div>
+          <h2 style="font-size: 1.75rem; margin-bottom: 4px; color: #FFF;">v2.0.0 — Social Watchlist & Sharing Milestone</h2>
+        </div>
+        <span style="background: var(--indigo-primary); color: #FFF; padding: 6px 16px; border-radius: 20px; font-weight: 700; font-size: 0.85rem;">Latest Release</span>
+      </div>
+
+      <p style="color: var(--text-secondary); margin-bottom: 20px; font-size: 1rem;">
+        Popcorn Pin 2.0 transforms your entertainment tracking experience into a connected Social Watchlist Sharing Platform!
+      </p>
+
+      <h3 style="font-size: 1.1rem; color: var(--text-primary); margin-bottom: 10px;">✨ What's New in v2.0.0:</h3>
+      <ul style="color: var(--text-secondary); padding-left: 20px; margin-bottom: 24px; line-height: 1.8;">
+        <li><strong>🌐 Public vs. Private Title Privacy:</strong> Granular privacy controls with 1-tap toggling (`🌐 Public` vs `🔒 Private`). Private titles remain encrypted and strictly hidden from followers.</li>
+        <li><strong>🎬 Friend Public Watchlist Screen:</strong> Full-screen view for exploring friends' public watchlists with real-time search, multi-selection, and `[ ✔ In Watchlist ]` duplicate badges.</li>
+        <li><strong>📥 1-Tap Watchlist Import:</strong> Clone selected titles directly into your Unwatched watchlist with 1 tap and automatic page navigation.</li>
+        <li><strong>👥 Social Hub Swipe Gestures:</strong> Horizontal swipe navigation across all 4 Social tabs (<code>Profile</code> ↔ <code>Find Friends</code> ↔ <code>Requests</code> ↔ <code>Following</code>).</li>
+        <li><strong>🔔 Deep-Linked Push Notifications:</strong> Real-time background alerts when friends add titles or start watching/rating movies with <code>[ View Watchlist ]</code> deep links.</li>
+      </ul>
+
+      <button class="btn-primary" onclick="showComingSoonModal()">Download APK v2.0.0</button>
+    </div>
+  </main>
+
+  <!-- Coming Soon Toast Modal -->
+  <div id="comingSoonModal" class="toast-overlay" onclick="closeComingSoonModal(event)">
+    <div class="toast-card" onclick="event.stopPropagation()">
+      <div class="toast-icon">🍿</div>
+      <h3 class="toast-title">Popcorn Pin v2.0.0</h3>
+      <p class="toast-body">
+        The official APK release is coming soon! The build is currently undergoing final verification and will be published shortly.
+      </p>
+      <button class="toast-btn" onclick="closeComingSoonModal()">Got It</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#features">Feature</a>
+      <a href="index.html#interactive">Preview</a>
+      <a href="versions.html">Versions</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </div>
+    <p class="footer-copy">© 2026 Popcorn Pin. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function showComingSoonModal() {
+      document.getElementById('comingSoonModal').classList.add('active');
+    }
+
+    function closeComingSoonModal(event) {
+      document.getElementById('comingSoonModal').classList.remove('active');
+    }
+  </script>
+
+</body>
+</html>
