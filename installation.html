@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Installation Guide - Popcorn Pin</title>
+  <link rel="icon" type="image/png" href="images/app_logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    .step-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      margin-bottom: 28px;
+      display: flex;
+      gap: 24px;
+      align-items: flex-start;
+      transition: all 0.3s ease;
+    }
+    .step-card:hover {
+      border-color: rgba(99, 91, 255, 0.4);
+      background: var(--card-hover);
+    }
+    .step-number {
+      background: var(--indigo-primary);
+      color: #FFF;
+      font-size: 1.25rem;
+      font-weight: 800;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 16px var(--indigo-glow);
+    }
+    .step-details h3 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--text-primary);
+    }
+    .step-details p {
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+      line-height: 1.6;
+      margin-bottom: 14px;
+    }
+    .alert-box {
+      background: rgba(255, 184, 0, 0.1);
+      border-left: 4px solid var(--amber-yellow);
+      padding: 16px;
+      border-radius: 8px;
+      margin-top: 12px;
+    }
+    .alert-box h4 {
+      color: var(--amber-yellow);
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .alert-box p {
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      margin-bottom: 0;
+    }
+    @media (max-width: 600px) {
+      .step-card {
+        flex-direction: column;
+        padding: 20px;
+        gap: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <img src="images/app_logo.png" alt="Popcorn Pin Logo">
+      <span>Popcorn Pin</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#features">Feature</a></li>
+      <li><a href="index.html#interactive">Preview</a></li>
+      <li><a href="versions.html">Versions</a></li>
+      <li><a href="installation.html" class="active">Installation</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Service</a></li>
+    </ul>
+    <button class="btn-primary" onclick="showComingSoonModal()">Get App v2.0.0</button>
+  </header>
+
+  <!-- Installation Guide Container -->
+  <main class="page-container">
+    <h1 class="page-title">APK Installation Guide</h1>
+    <span class="page-date">How to install Popcorn Pin v2.0.0 on Android</span>
+
+    <div class="policy-block">
+      <p>
+        Because Popcorn Pin is distributed directly as an APK file, Android OS requires a quick 1-time permission setup to install apps downloaded outside the Google Play Store. Follow these simple steps to install Popcorn Pin in under 1 minute.
+      </p>
+    </div>
+
+    <!-- Step 1 -->
+    <div class="step-card">
+      <div class="step-number">1</div>
+      <div class="step-details">
+        <h3>Download the Release APK</h3>
+        <p>
+          Click the <strong>Download APK v2.0.0</strong> button on our official website or versions page. Your browser (Chrome, Edge, or Firefox) will download the <code>PopcornPin-v2.0.0.apk</code> file to your device's Downloads folder.
+        </p>
+      </div>
+    </div>
+
+    <!-- Step 2 -->
+    <div class="step-card">
+      <div class="step-number">2</div>
+      <div class="step-details">
+        <h3>Allow "Install from Unknown Sources"</h3>
+        <p>
+          When you tap the downloaded APK file, Android will prompt a security dialog: <em>"For your security, your phone is not allowed to install unknown apps from this source."</em>
+        </p>
+        <p>
+          Tap <strong>Settings</strong> on the prompt $\rightarrow$ toggle ON <strong>"Allow from this source"</strong> (for Chrome/Browser) $\rightarrow$ tap the back arrow to return to installation.
+        </p>
+      </div>
+    </div>
+
+    <!-- Step 3 -->
+    <div class="step-card">
+      <div class="step-number">3</div>
+      <div class="step-details">
+        <h3>Google Play Protect Prompt ("Install Anyway")</h3>
+        <p>
+          Google Play Protect scans all browser-downloaded APKs. If you see a warning dialog stating <em>"Blocked by Play Protect - Unrecognized App"</em>:
+        </p>
+        <ol style="color: var(--text-secondary); padding-left: 20px; font-size: 0.95rem; margin-bottom: 12px;">
+          <li>Tap <strong>"More details"</strong> (or the small arrow dropdown at the bottom of the prompt).</li>
+          <li>Tap <strong>"Install anyway"</strong> to proceed with installation.</li>
+        </ol>
+
+        <div class="alert-box">
+          <h4>💡 Why does Play Protect display this prompt?</h4>
+          <p>
+            Play Protect automatically flags any newly published APK that is sideloaded directly from a web browser instead of the Google Play Store. Popcorn Pin is 100% safe, verified, open-source, and privacy-focused!
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 4 -->
+    <div class="step-card">
+      <div class="step-number">4</div>
+      <div class="step-details">
+        <h3>Launch & Sign In with Google</h3>
+        <p>
+          Once installation completes, tap <strong>Open</strong> to launch Popcorn Pin. Tap <strong>Get Started</strong> on the onboarding screen, sign in securely with your Google Account, and start pinning your favorite movies and TV shows!
+        </p>
+      </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <div class="policy-block" style="margin-top: 48px;">
+      <h2>Frequently Asked Questions</h2>
+
+      <div style="background: var(--card-bg); border-radius: 12px; padding: 20px; border: 1px solid var(--border-subtle); margin-bottom: 16px;">
+        <h4 style="color: #FFF; margin-bottom: 8px;">Is Popcorn Pin safe to install?</h4>
+        <p style="margin-bottom: 0;">Yes, 100%! Popcorn Pin contains zero malware, zero ads, and zero tracking scripts. All source code is open and built with official Android Jetpack Compose and Google Firebase SDKs.</p>
+      </div>
+
+      <div style="background: var(--card-bg); border-radius: 12px; padding: 20px; border: 1px solid var(--border-subtle);">
+        <h4 style="color: #FFF; margin-bottom: 8px;">How do I update Popcorn Pin in the future?</h4>
+        <p style="margin-bottom: 0;">When a new version (e.g. v2.1.0) is released, simply download the new APK and install it. Because all releases are signed with our official Release Key, your phone will perform a seamless in-place update with 0 data loss!</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Coming Soon Toast Modal -->
+  <div id="comingSoonModal" class="toast-overlay" onclick="closeComingSoonModal(event)">
+    <div class="toast-card" onclick="event.stopPropagation()">
+      <div class="toast-icon">🍿</div>
+      <h3 class="toast-title">Popcorn Pin v2.0.0</h3>
+      <p class="toast-body">
+        The official APK release is coming soon! The build is currently undergoing final verification and will be published shortly.
+      </p>
+      <button class="toast-btn" onclick="closeComingSoonModal()">Got It</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#features">Feature</a>
+      <a href="index.html#interactive">Preview</a>
+      <a href="versions.html">Versions</a>
+      <a href="installation.html">Installation</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </div>
+    <p class="footer-copy">© 2026 Popcorn Pin. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function showComingSoonModal() {
+      document.getElementById('comingSoonModal').classList.add('active');
+    }
+
+    function closeComingSoonModal(event) {
+      document.getElementById('comingSoonModal').classList.remove('active');
+    }
+  </script>
+
+</body>
+</html>
